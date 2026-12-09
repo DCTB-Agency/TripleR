@@ -435,10 +435,6 @@
 / /nl/ 301
 
 /api/lead /.netlify/functions/lead 200
-/en/* /en/404.html 404
-/fr/* /fr/404.html 404
-/nl/* /nl/404.html 404
-
 # Productupdate november 2026: SS102/SS103 heten nu SU102/SU103; SS104 en SS12PF20 vervallen; Industriële oliefiltratie zit in Oplossingen
 /nl/producten/ss102/ /nl/producten/su102/ 301
 /nl/producten/ss103/ /nl/producten/su103/ 301
@@ -484,3 +480,7 @@
 /en/solutions/industrial-oil-filtration/ /en/solutions/ 301
 /fr/solutions/filtration-huile-industrielle/ /fr/solutions/ 301
 /de/loesungen/industrielle-oelfiltration/ /de/loesungen/ 301
+
+/en/* /en/404.html 404
+/fr/* /fr/404.html 404
+/nl/* /nl/404.html 404
