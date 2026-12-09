@@ -130,7 +130,7 @@
   $('kq').value = F.q; if (F.vol) $('kvol').value = F.vol;
 
   /* volgorde: eerst de filterelementen, dan BU, SE en OSCA */
-  const CAT_ORDER = ['elementen', 'druk', 'offline', 'lagedruk', 'water', 'lucht', 'proces', 'vullen'];
+  const CAT_ORDER = ['water', 'lagedruk', 'druk', 'offline', 'elementen'];
   const SER_ORDER = ['el-m', 'el-e', 'el-x', 'el-d', 'el-v', 'el-w', 'el-pre', 'bu', 'bu-wind', 'se', 'se-mobile', 'osca', 'hp', 'tr', 'ss', 'vacuum', 'ws', 'quicktoron', 'centrifuges', 'vp'];
   const CAT_IMG = { elementen: 'elements.png', druk: 'BU-Series.png', offline: 'se.png', lagedruk: 'ss.png', water: 'vacuum.png', lucht: 'quicktoron.png', proces: 'centrifuge.png', vullen: 'osca.png' };
   const inCat = p => F.cat === 'alle' || p.cat === F.cat || (p.also || []).includes(F.cat);

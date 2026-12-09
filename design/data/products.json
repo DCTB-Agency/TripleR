@@ -1,34 +1,24 @@
 {
  "cats": [
   {
-   "id": "druk",
-   "n": "Op de drukleiding",
-   "s": "Bypassfilters die u aansluit op een bestaande drukleiding. Geen pomp of motor nodig."
+   "id": "water",
+   "n": "Water- en luchtfiltratie",
+   "s": "Vacuümdrogers, olie-waterafscheiders en ontluchters."
   },
   {
    "id": "lagedruk",
-   "n": "Bypass bij lage druk",
-   "s": "Filterhuizen voor motorolie, smeersystemen en filterinstallaties tot enkele bar."
+   "n": "Bypassfiltratie bij lage druk",
+   "s": "Filterhuizen voor smeersystemen en filterinstallaties tot enkele bar."
+  },
+  {
+   "id": "druk",
+   "n": "Filtratie op de druklijn",
+   "s": "Bypassfilters die u aansluit op een bestaande drukleiding. Geen pomp of motor nodig."
   },
   {
    "id": "offline",
-   "n": "Offline met eigen pomp",
+   "n": "Offlinefiltratie met eigen pomp",
    "s": "Zelfaanzuigende units met motor-pompgroep: stationair, aan de wand of mobiel."
-  },
-  {
-   "id": "vullen",
-   "n": "Vulpompen",
-   "s": "Olie gefilterd overpompen en machines vullen."
-  },
-  {
-   "id": "water",
-   "n": "Water verwijderen",
-   "s": "Vacuümdrogers en olie-waterafscheiders."
-  },
-  {
-   "id": "lucht",
-   "n": "Lucht en schuim",
-   "s": "Ontluchters op basis van het cycloonprincipe."
   },
   {
    "id": "elementen",
@@ -55,7 +45,7 @@
   "bu": {
    "n": "BU-serie",
    "cat": "druk",
-   "img": "BU-Series.png",
+   "img": "bu100e.png",
    "pdf": "BU-2023-UK-.pdf",
    "s": "Bypassfilters voor hydraulische systemen, direct op de drukleiding."
   },
@@ -73,37 +63,51 @@
    "pdf": "STEEL-housing-HP.pdf",
    "s": "Stalen bypasshuizen voor (koel)compressoren."
   },
+  "tr": {
+   "n": "TR-serie",
+   "cat": "druk",
+   "img": "al100.png",
+   "pdf": "TR-2019-ENGLISH.pdf",
+   "s": "Aluminium bypassfilters met 1 tot 4 elementen, voor systemen tot 6 bar."
+  },
+  "su": {
+   "n": "SU-serie",
+   "cat": "lagedruk",
+   "img": "su102.png",
+   "pdf": null,
+   "s": "Roestvaststalen bypassfilterhuizen met 2 of 3 elementen, op de bestaande druk."
+  },
   "ss": {
    "n": "SS-serie",
    "cat": "lagedruk",
    "img": "ss.png",
    "pdf": "SS-2019-ENGLISH-.pdf",
-   "s": "Stalen filterhuizen voor 2 tot 12 elementen, voor hoge debieten."
+   "s": "Stalen filterhuizen met 5 of 6 elementen, voor hoge debieten."
   },
   "se": {
    "n": "SE-serie",
    "cat": "offline",
-   "img": "se.png",
+   "img": "se400e-bh.jpg",
    "pdf": "SE-2019-ENGLISH.pdf",
    "s": "Offline oliereinigers met eigen motor-pompgroep."
   },
   "se-mobile": {
    "n": "SE Mobile",
    "cat": "offline",
-   "img": "se.png",
+   "img": "se100e-mh.png",
    "pdf": "SE-Mobile-2023-ENGLISH.pdf",
    "s": "Mobiele SE-units op wielen, voor service en onderhoud."
   },
   "osca": {
    "n": "OSCA-serie",
    "cat": "offline",
-   "img": "osca.png",
+   "img": "osca-ss305-2r.jpg",
    "pdf": "OSCA-2019-ENGLISH.pdf",
    "s": "Offline reinigers met hoog debiet voor grote volumes."
   },
   "vp": {
    "n": "Vulpompen",
-   "cat": "vullen",
+   "cat": "offline",
    "img": null,
    "pdf": null,
    "s": "Pompen om olie te vullen en over te pompen."
@@ -124,7 +128,7 @@
   },
   "quicktoron": {
    "n": "Quicktoron",
-   "cat": "lucht",
+   "cat": "water",
    "img": "quicktoron.png",
    "pdf": "QUICKTORON-2023-ENGLISH.pdf",
    "s": "Cycloon-ontluchter in roestvast staal."
@@ -247,7 +251,7 @@
    "confirm": [
     "Datasheet: debiet gegarandeerd van 10 tot 245 bar; elders op de site staat \"tot 450 bar\""
    ],
-   "img": "BU-Series.png",
+   "img": "bu30e.png",
    "cat": "druk",
    "pdf": "BU-2023-UK-.pdf",
    "also": [],
@@ -325,7 +329,7 @@
    "confirm": [
     "Datasheet: debiet gegarandeerd van 10 tot 245 bar; elders op de site staat \"tot 450 bar\""
    ],
-   "img": "BU-Series.png",
+   "img": "bu100e.png",
    "cat": "druk",
    "pdf": "BU-2023-UK-.pdf",
    "also": [],
@@ -400,7 +404,7 @@
    "confirm": [
     "Datasheet: debiet gegarandeerd van 10 tot 245 bar; elders op de site staat \"tot 450 bar\""
    ],
-   "img": "BU-Series.png",
+   "img": "bu200e.png",
    "cat": "druk",
    "pdf": "BU-2023-UK-.pdf",
    "also": [],
@@ -475,7 +479,7 @@
    "confirm": [
     "Datasheet: debiet gegarandeerd van 10 tot 245 bar; elders op de site staat \"tot 450 bar\""
    ],
-   "img": "BU-Series.png",
+   "img": "bu300e.png",
    "cat": "druk",
    "pdf": "BU-2023-UK-.pdf",
    "also": [],
@@ -547,7 +551,7 @@
    "confirm": [
     "Datasheet: debiet gegarandeerd van 10 tot 245 bar; elders op de site staat \"tot 450 bar\""
    ],
-   "img": "BU-Series.png",
+   "img": "bu100e.png",
    "cat": "druk",
    "pdf": "BU-2023-UK-.pdf",
    "also": [],
@@ -619,7 +623,7 @@
    "confirm": [
     "Datasheet: debiet gegarandeerd van 10 tot 245 bar; elders op de site staat \"tot 450 bar\""
    ],
-   "img": "BU-Series.png",
+   "img": "bu200e.png",
    "cat": "druk",
    "pdf": "BU-2023-UK-.pdf",
    "also": [],
@@ -691,7 +695,7 @@
    "confirm": [
     "Datasheet: debiet gegarandeerd van 10 tot 245 bar; elders op de site staat \"tot 450 bar\""
    ],
-   "img": "BU-Series.png",
+   "img": "bu300e.png",
    "cat": "druk",
    "pdf": "BU-2023-UK-.pdf",
    "also": [],
@@ -828,187 +832,409 @@
    "hidden": false
   },
   {
-   "id": "ss102",
-   "series": "ss",
-   "n": "SS102",
-   "art": "TR-11400",
+   "id": "al100",
+   "series": "tr",
+   "n": "AL100",
+   "art": "TR-10450",
    "old": null,
-   "s": "Stalen filterhuis met 2 elementen, voor filterinstallaties met hoog debiet en hoge viscositeit.",
+   "s": "Aluminium bypassfilter met 1 element, voor motorolie en systemen tot 6 bar.",
    "specs": [
     [
-     "Debiet (olie 32 cSt)",
-     "~6 l/min"
+     "Max. druk",
+     "6 bar"
     ],
     [
-     "Druk",
-     "max. 4,5 bar werkdruk, barstdruk 15 bar"
+     "Motorolievolume",
+     "< 45 l"
+    ],
+    [
+     "Max. debiet",
+     "< 0,5 l/min"
     ],
     [
      "Aansluiting in/uit",
-     "3/8\""
+     "1/4\" x 3/8\" BSPT"
     ],
     [
      "Elementen",
-     "2 × M/E/X/D/WE100, hoogte 114 mm"
+     "1 × E100, X100 of D100"
+    ],
+    [
+     "Gewicht",
+     "5,5 kg"
+    ]
+   ],
+   "fluid": [
+    "eng",
+    "lube",
+    "hyd"
+   ],
+   "version": [
+    "stationair"
+   ],
+   "vol": [
+    0,
+    45
+   ],
+   "volGrey": null,
+   "flow": 0.5,
+   "elements": [
+    "e100",
+    "x100",
+    "d100"
+   ],
+   "fits": [],
+   "page": 2,
+   "confirm": [],
+   "img": "al100.png",
+   "cat": "druk",
+   "pdf": "TR-2019-ENGLISH.pdf",
+   "also": [],
+   "hidden": false
+  },
+  {
+   "id": "al200",
+   "series": "tr",
+   "n": "AL200",
+   "art": "TR-121048",
+   "old": null,
+   "s": "Aluminium bypassfilter met 2 elementen, voor motorolie en systemen tot 6 bar.",
+   "specs": [
+    [
+     "Max. druk",
+     "6 bar"
+    ],
+    [
+     "Motorolievolume",
+     "< 100 l"
+    ],
+    [
+     "Max. debiet",
+     "< 1,0 l/min"
+    ],
+    [
+     "Aansluiting in/uit",
+     "1/4\" x 3/8\" BSPT"
+    ],
+    [
+     "Elementen",
+     "2 × E100, X100 of D100"
+    ],
+    [
+     "Gewicht",
+     "12 kg"
+    ]
+   ],
+   "fluid": [
+    "eng",
+    "lube",
+    "hyd"
+   ],
+   "version": [
+    "stationair"
+   ],
+   "vol": [
+    0,
+    100
+   ],
+   "volGrey": null,
+   "flow": 1.0,
+   "elements": [
+    "e100",
+    "x100",
+    "d100"
+   ],
+   "fits": [],
+   "page": 2,
+   "confirm": [
+    "TRIS vermeldt voor hydrauliek een hoger debiet en olievolume; datasheet TR-2019 gaat uit van motorolie"
+   ],
+   "img": "al200.png",
+   "cat": "druk",
+   "pdf": "TR-2019-ENGLISH.pdf",
+   "also": [],
+   "hidden": false
+  },
+  {
+   "id": "al300",
+   "series": "tr",
+   "n": "AL300",
+   "art": "TR-121049",
+   "old": null,
+   "s": "Aluminium bypassfilter met 3 elementen, voor motorolie en systemen tot 6 bar.",
+   "specs": [
+    [
+     "Max. druk",
+     "6 bar"
+    ],
+    [
+     "Motorolievolume",
+     "< 150 l"
+    ],
+    [
+     "Max. debiet",
+     "< 1,5 l/min"
+    ],
+    [
+     "Aansluiting in/uit",
+     "1/4\" x 3/8\" BSPT"
+    ],
+    [
+     "Elementen",
+     "3 × E100, X100 of D100"
     ],
     [
      "Gewicht",
      "18 kg"
-    ],
-    [
-     "Afmetingen",
-     "300 x 300 x 600 mm"
-    ],
-    [
-     "Materiaal",
-     "koolstofstaal"
     ]
    ],
    "fluid": [
-    "hyd",
-    "lube"
+    "eng",
+    "lube",
+    "hyd"
    ],
    "version": [
     "stationair"
    ],
-   "vol": null,
+   "vol": [
+    0,
+    150
+   ],
    "volGrey": null,
-   "flow": null,
+   "flow": 1.5,
    "elements": [
-    "m100",
     "e100",
     "x100",
-    "d100",
-    "we100"
+    "d100"
    ],
-   "fits": [],
-   "page": 2,
-   "confirm": [],
-   "img": "ss.png",
-   "cat": "lagedruk",
-   "pdf": "SS-2019-ENGLISH-.pdf",
-   "also": [],
-   "hidden": false
-  },
-  {
-   "id": "ss103",
-   "series": "ss",
-   "n": "SS103",
-   "art": "TR-11410",
-   "old": null,
-   "s": "Stalen filterhuis met 3 elementen, voor filterinstallaties met hoog debiet en hoge viscositeit.",
-   "specs": [
-    [
-     "Debiet (olie 32 cSt)",
-     "~9 l/min"
-    ],
-    [
-     "Druk",
-     "max. 4,5 bar werkdruk, barstdruk 15 bar"
-    ],
-    [
-     "Aansluiting in/uit",
-     "3/8\""
-    ],
-    [
-     "Elementen",
-     "3 × M/E/X/D/WE100, hoogte 114 mm"
-    ],
-    [
-     "Gewicht",
-     "22 kg"
-    ],
-    [
-     "Afmetingen",
-     "300 x 300 x 743 mm"
-    ],
-    [
-     "Materiaal",
-     "koolstofstaal"
-    ]
-   ],
-   "fluid": [
-    "hyd",
-    "lube"
-   ],
-   "version": [
-    "stationair"
-   ],
-   "vol": null,
-   "volGrey": null,
-   "flow": null,
-   "elements": [
-    "m100",
-    "e100",
-    "x100",
-    "d100",
-    "we100"
-   ],
-   "fits": [],
-   "page": 2,
-   "confirm": [],
-   "img": "ss.png",
-   "cat": "lagedruk",
-   "pdf": "SS-2019-ENGLISH-.pdf",
-   "also": [],
-   "hidden": false
-  },
-  {
-   "id": "ss104",
-   "series": "ss",
-   "n": "SS104",
-   "art": "TR-11420",
-   "old": null,
-   "s": "Stalen filterhuis met 4 elementen, voor filterinstallaties met hoog debiet en hoge viscositeit.",
-   "specs": [
-    [
-     "Debiet (olie 32 cSt)",
-     "~15 l/min"
-    ],
-    [
-     "Druk",
-     "max. 4,5 bar werkdruk, barstdruk 15 bar"
-    ],
-    [
-     "Aansluiting in/uit",
-     "3/8\""
-    ],
-    [
-     "Elementen",
-     "4 × M/E/X100, hoogte 80 mm"
-    ],
-    [
-     "Gewicht",
-     "22 kg"
-    ],
-    [
-     "Afmetingen",
-     "300 x 300 x 743 mm"
-    ],
-    [
-     "Materiaal",
-     "koolstofstaal"
-    ]
-   ],
-   "fluid": [
-    "hyd",
-    "lube"
-   ],
-   "version": [
-    "stationair"
-   ],
-   "vol": null,
-   "volGrey": null,
-   "flow": null,
-   "elements": [],
    "fits": [],
    "page": 2,
    "confirm": [
-    "H80-elementen 100-formaat (M/E/X100-H80) zijn volgens de elementenbrochure uit productie"
+    "TRIS vermeldt voor hydrauliek een hoger debiet en olievolume; datasheet TR-2019 gaat uit van motorolie"
    ],
-   "img": "ss.png",
+   "img": "al300.png",
+   "cat": "druk",
+   "pdf": "TR-2019-ENGLISH.pdf",
+   "also": [],
+   "hidden": false
+  },
+  {
+   "id": "al400",
+   "series": "tr",
+   "n": "AL400",
+   "art": "TR-121051",
+   "old": null,
+   "s": "Aluminium bypassfilter met 4 elementen, voor motorolie en systemen tot 6 bar.",
+   "specs": [
+    [
+     "Max. druk",
+     "6 bar"
+    ],
+    [
+     "Motorolievolume",
+     "< 200 l"
+    ],
+    [
+     "Max. debiet",
+     "< 2,0 l/min"
+    ],
+    [
+     "Aansluiting in/uit",
+     "1/4\" x 3/8\" BSPT"
+    ],
+    [
+     "Elementen",
+     "4 × E100, X100 of D100"
+    ],
+    [
+     "Gewicht",
+     "25 kg"
+    ]
+   ],
+   "fluid": [
+    "eng",
+    "lube",
+    "hyd"
+   ],
+   "version": [
+    "stationair"
+   ],
+   "vol": [
+    0,
+    200
+   ],
+   "volGrey": null,
+   "flow": 2.0,
+   "elements": [
+    "e100",
+    "x100",
+    "d100"
+   ],
+   "fits": [],
+   "page": 2,
+   "confirm": [
+    "TRIS vermeldt voor hydrauliek een hoger debiet en olievolume; datasheet TR-2019 gaat uit van motorolie"
+   ],
+   "img": "al400.png",
+   "cat": "druk",
+   "pdf": "TR-2019-ENGLISH.pdf",
+   "also": [],
+   "hidden": false
+  },
+  {
+   "id": "su102",
+   "series": "su",
+   "n": "SU102",
+   "art": "TR0100402",
+   "old": "TR-11200",
+   "s": "Roestvaststalen bypassfilterhuis met 2 elementen, aangesloten op de bestaande druk tot 6 bar.",
+   "specs": [
+    [
+     "Debiet",
+     "4,0 l/min"
+    ],
+    [
+     "Max. druk",
+     "6 bar"
+    ],
+    [
+     "Max. viscositeit",
+     "180 cSt bij 40 °C"
+    ],
+    [
+     "Aansluiting in/uit",
+     "1/2\" x 1/2\""
+    ],
+    [
+     "Elementen",
+     "2 × 100-formaat"
+    ],
+    [
+     "Olievolume",
+     "tot 1.200 l"
+    ],
+    [
+     "Gewicht",
+     "8 kg"
+    ],
+    [
+     "Afmetingen",
+     "23 x 60 cm"
+    ],
+    [
+     "Materiaal",
+     "roestvast staal"
+    ]
+   ],
+   "fluid": [
+    "hyd",
+    "lube",
+    "eng"
+   ],
+   "version": [
+    "stationair",
+    "wand"
+   ],
+   "vol": [
+    600,
+    1200
+   ],
+   "volGrey": null,
+   "flow": 4.0,
+   "elements": [
+    "m100",
+    "e100",
+    "x100",
+    "d100",
+    "we100"
+   ],
+   "fits": [],
+   "page": 2,
+   "confirm": [
+    "Bron: oilcleaner.eu (TRIS), geen datasheet van Triple R Europe",
+    "Max. druk: 6 bar in de specificaties, 5 bar in de tekst"
+   ],
+   "img": "su102.png",
    "cat": "lagedruk",
-   "pdf": "SS-2019-ENGLISH-.pdf",
+   "pdf": null,
+   "also": [],
+   "hidden": false
+  },
+  {
+   "id": "su103",
+   "series": "su",
+   "n": "SU103",
+   "art": "TR0100502",
+   "old": "TR-11300",
+   "s": "Roestvaststalen bypassfilterhuis met 3 elementen, aangesloten op de bestaande druk tot 5 bar.",
+   "specs": [
+    [
+     "Debiet",
+     "6,0 l/min"
+    ],
+    [
+     "Max. druk",
+     "5 bar"
+    ],
+    [
+     "Max. viscositeit",
+     "180 cSt bij 40 °C"
+    ],
+    [
+     "Aansluiting in/uit",
+     "1/2\" x 1/2\""
+    ],
+    [
+     "Elementen",
+     "3 × 100-formaat"
+    ],
+    [
+     "Olievolume",
+     "tot 1.800 l"
+    ],
+    [
+     "Gewicht",
+     "12 kg"
+    ],
+    [
+     "Afmetingen",
+     "23 x 74 cm"
+    ],
+    [
+     "Materiaal",
+     "roestvast staal"
+    ]
+   ],
+   "fluid": [
+    "hyd",
+    "lube",
+    "eng"
+   ],
+   "version": [
+    "stationair",
+    "wand"
+   ],
+   "vol": [
+    1200,
+    1800
+   ],
+   "volGrey": null,
+   "flow": 6.0,
+   "elements": [
+    "m100",
+    "e100",
+    "x100",
+    "d100",
+    "we100"
+   ],
+   "fits": [],
+   "page": 2,
+   "confirm": [
+    "Bron: oilcleaner.eu (TRIS), geen datasheet van Triple R Europe"
+   ],
+   "img": "su103.png",
+   "cat": "lagedruk",
+   "pdf": null,
    "also": [],
    "hidden": false
   },
@@ -1126,63 +1352,6 @@
     "e300-h80",
     "x300-h80"
    ],
-   "fits": [],
-   "page": 2,
-   "confirm": [],
-   "img": "ss.png",
-   "cat": "lagedruk",
-   "pdf": "SS-2019-ENGLISH-.pdf",
-   "also": [],
-   "hidden": false
-  },
-  {
-   "id": "ss12pf20",
-   "series": "ss",
-   "n": "SS12PF20",
-   "art": "TR-12660",
-   "old": null,
-   "s": "Stalen filterhuis met 12 elementen, voor filterinstallaties met hoog debiet en hoge viscositeit.",
-   "specs": [
-    [
-     "Debiet (olie 32 cSt)",
-     "30 tot 60 l/min"
-    ],
-    [
-     "Druk",
-     "max. 4,5 bar werkdruk, barstdruk 15 bar"
-    ],
-    [
-     "Aansluiting in/uit",
-     "1\""
-    ],
-    [
-     "Elementen",
-     "12 × PF20, verschillende fijnheden"
-    ],
-    [
-     "Gewicht",
-     "78 kg"
-    ],
-    [
-     "Afmetingen",
-     "480 x 480 x 1250 mm"
-    ],
-    [
-     "Materiaal",
-     "koolstofstaal"
-    ]
-   ],
-   "fluid": [
-    "hyd",
-    "lube"
-   ],
-   "version": [
-    "stationair"
-   ],
-   "vol": null,
-   "volGrey": null,
-   "flow": null,
-   "elements": [],
    "fits": [],
    "page": 2,
    "confirm": [],
@@ -1402,7 +1571,7 @@
    "fits": [],
    "page": 2,
    "confirm": [],
-   "img": "se.png",
+   "img": "se400e-bh.jpg",
    "cat": "offline",
    "pdf": "SE-2019-ENGLISH.pdf",
    "also": [],
@@ -1528,6 +1697,83 @@
    "hidden": false
   },
   {
+   "id": "se100e-mh",
+   "series": "se-mobile",
+   "n": "SE100E-MH",
+   "art": "SE100 MH-1OS",
+   "old": null,
+   "s": "Mobiele oliereiniger met 1 AL100-huis, voor hydraulische olie.",
+   "specs": [
+    [
+     "Debiet",
+     "2,5 l/min"
+    ],
+    [
+     "Motor",
+     "230 V x 1"
+    ],
+    [
+     "Vermogen",
+     "0,18 kW"
+    ],
+    [
+     "Aansluiting in/uit",
+     "12L x 10L"
+    ],
+    [
+     "Elementen",
+     "1 × 100-formaat"
+    ],
+    [
+     "Max. viscositeit",
+     "180 cSt bij 40 °C"
+    ],
+    [
+     "Olievolume",
+     "tot 750 l"
+    ],
+    [
+     "Overdrukventiel",
+     "6,0 bar"
+    ],
+    [
+     "Materiaal",
+     "aluminium"
+    ]
+   ],
+   "fluid": [
+    "hyd",
+    "fuel"
+   ],
+   "version": [
+    "mobiel"
+   ],
+   "vol": [
+    0,
+    750
+   ],
+   "volGrey": null,
+   "flow": 2.5,
+   "elements": [
+    "m100",
+    "e100",
+    "x100",
+    "d100",
+    "we100",
+    "v100-m"
+   ],
+   "fits": [],
+   "page": 2,
+   "confirm": [
+    "Bron: oilcleaner.eu (TRIS); niet in de datasheet SE-Mobile-2023"
+   ],
+   "img": "se100e-mh.png",
+   "cat": "offline",
+   "pdf": "SE-Mobile-2023-ENGLISH.pdf",
+   "also": [],
+   "hidden": false
+  },
+  {
    "id": "se200e-mh",
    "series": "se-mobile",
    "n": "SE200E-MH",
@@ -1588,7 +1834,7 @@
    "fits": [],
    "page": 2,
    "confirm": [],
-   "img": "se.png",
+   "img": "se200e-mh.jpg",
    "cat": "offline",
    "pdf": "SE-Mobile-2023-ENGLISH.pdf",
    "also": [],
@@ -1655,7 +1901,7 @@
    "fits": [],
    "page": 2,
    "confirm": [],
-   "img": "se.png",
+   "img": "se400e-mh.jpg",
    "cat": "offline",
    "pdf": "SE-Mobile-2023-ENGLISH.pdf",
    "also": [],
@@ -1882,7 +2128,7 @@
    "confirm": [
     "Artikelnummer niet vermeld in de datasheet"
    ],
-   "img": "osca.png",
+   "img": "osca-su103-2r.jpg",
    "cat": "offline",
    "pdf": "OSCA-2019-ENGLISH.pdf",
    "also": [],
@@ -1954,7 +2200,7 @@
    "confirm": [
     "Artikelnummer niet vermeld in de datasheet"
    ],
-   "img": "osca.png",
+   "img": "osca-su103-3r.jpg",
    "cat": "offline",
    "pdf": "OSCA-2019-ENGLISH.pdf",
    "also": [],
@@ -2025,7 +2271,7 @@
    "confirm": [
     "Artikelnummer niet vermeld in de datasheet"
    ],
-   "img": "osca.png",
+   "img": "osca-ss305-1r.jpg",
    "cat": "offline",
    "pdf": "OSCA-2019-ENGLISH.pdf",
    "also": [],
@@ -2096,7 +2342,7 @@
    "confirm": [
     "Artikelnummer niet vermeld in de datasheet"
    ],
-   "img": "osca.png",
+   "img": "osca-ss305-2r.jpg",
    "cat": "offline",
    "pdf": "OSCA-2019-ENGLISH.pdf",
    "also": [],
@@ -2349,7 +2595,7 @@
    "page": 2,
    "confirm": [],
    "img": "quicktoron.png",
-   "cat": "lucht",
+   "cat": "water",
    "pdf": "QUICKTORON-2023-ENGLISH.pdf",
    "also": [],
    "hidden": false
@@ -2410,7 +2656,7 @@
    "page": 2,
    "confirm": [],
    "img": "quicktoron.png",
-   "cat": "lucht",
+   "cat": "water",
    "pdf": "QUICKTORON-2023-ENGLISH.pdf",
    "also": [],
    "hidden": false
@@ -2571,7 +2817,7 @@
     ],
     [
      "Past in",
-     "BU100E/BU200E/BU300E, SE100 tot SE600, AL100 en TR-serie, OSCA AL-serie, SU/SS102, SU/SS103, AL100-HP"
+     "BU100E/BU200E/BU300E, SE100 tot SE600, AL100 en TR-serie, OSCA AL-serie, SU102, SU103, AL100-HP"
     ]
    ],
    "fluid": [],
@@ -2588,6 +2834,7 @@
     "se200e-bh",
     "se400e-bh",
     "se600e-bh",
+    "se100e-mh",
     "se200e-mh",
     "se400e-mh",
     "al100",
@@ -2595,8 +2842,8 @@
     "al300",
     "al400",
     "al100-hp",
-    "ss102",
-    "ss103",
+    "su102",
+    "su103",
     "cs-su102-h114-2r",
     "cs-su103-h114-2r",
     "cs-su103-h114-3r"
@@ -2888,7 +3135,7 @@
     ],
     [
      "Past in",
-     "BU100E/BU200E/BU300E, SE100 tot SE600, AL100 en TR-serie, OSCA AL-serie, SU/SS102, SU/SS103, AL100-HP"
+     "BU100E/BU200E/BU300E, SE100 tot SE600, AL100 en TR-serie, OSCA AL-serie, SU102, SU103, AL100-HP"
     ]
    ],
    "fluid": [],
@@ -2905,6 +3152,7 @@
     "se200e-bh",
     "se400e-bh",
     "se600e-bh",
+    "se100e-mh",
     "se200e-mh",
     "se400e-mh",
     "al100",
@@ -2912,8 +3160,8 @@
     "al300",
     "al400",
     "al100-hp",
-    "ss102",
-    "ss103",
+    "su102",
+    "su103",
     "cs-su102-h114-2r",
     "cs-su103-h114-2r",
     "cs-su103-h114-3r"
@@ -3201,7 +3449,7 @@
     ],
     [
      "Past in",
-     "BU100E/BU200E/BU300E, SE100 tot SE600, AL100 en TR-serie, OSCA AL-serie, SU/SS102, SU/SS103, AL100-HP"
+     "BU100E/BU200E/BU300E, SE100 tot SE600, AL100 en TR-serie, OSCA AL-serie, SU102, SU103, AL100-HP"
     ]
    ],
    "fluid": [],
@@ -3218,6 +3466,7 @@
     "se200e-bh",
     "se400e-bh",
     "se600e-bh",
+    "se100e-mh",
     "se200e-mh",
     "se400e-mh",
     "al100",
@@ -3225,8 +3474,8 @@
     "al300",
     "al400",
     "al100-hp",
-    "ss102",
-    "ss103",
+    "su102",
+    "su103",
     "cs-su102-h114-2r",
     "cs-su103-h114-2r",
     "cs-su103-h114-3r"
@@ -3396,7 +3645,7 @@
     ],
     [
      "Past in",
-     "BU100E/BU200E/BU300E, SE100 tot SE600, AL100 en TR-serie, OSCA AL-serie, SU/SS102, SU/SS103, AL100-HP"
+     "BU100E/BU200E/BU300E, SE100 tot SE600, AL100 en TR-serie, OSCA AL-serie, SU102, SU103, AL100-HP"
     ]
    ],
    "fluid": [],
@@ -3413,6 +3662,7 @@
     "se200e-bh",
     "se400e-bh",
     "se600e-bh",
+    "se100e-mh",
     "se200e-mh",
     "se400e-mh",
     "al100",
@@ -3420,8 +3670,8 @@
     "al300",
     "al400",
     "al100-hp",
-    "ss102",
-    "ss103",
+    "su102",
+    "su103",
     "cs-su102-h114-2r",
     "cs-su103-h114-2r",
     "cs-su103-h114-3r"
@@ -3539,7 +3789,8 @@
     "se100e-bh",
     "se200e-bh",
     "se400e-bh",
-    "se600e-bh"
+    "se600e-bh",
+    "se100e-mh"
    ],
    "page": 2,
    "confirm": [
@@ -3970,7 +4221,7 @@
     "Foto, artikelnummer en datasheet van de VP20 aanleveren"
    ],
    "img": null,
-   "cat": "vullen",
+   "cat": "offline",
    "pdf": null,
    "also": [],
    "hidden": false

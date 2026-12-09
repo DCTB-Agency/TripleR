@@ -7,7 +7,7 @@
 <meta name="description" content="Vind de Triple R-distributeur bij u in de buurt: hoofdkantoor in Aartselaar en gecertificeerde distributeurs in 21 Europese landen, op een interactieve kaart.">
 <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="tokens.css?v=47c7def2">
-<link rel="stylesheet" href="site.css?v=e5e5ecdc">
+<link rel="stylesheet" href="site.css?v=d4457bac">
 <style>
 /* ===== Netwerk: kaart ===== */
 .net{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:var(--s-5);align-items:start}
@@ -28,6 +28,9 @@
 @keyframes ping{to{transform:scale(2.6);opacity:0}}
 .pin b{position:absolute;left:12px;top:-11px;white-space:nowrap;font:600 12px var(--font-sans);color:#fff;background:rgb(8 10 36 / .85);padding:3px 8px;border-radius:8px;opacity:0;transform:translateX(-4px) scale(calc(1 / var(--s)));transform-origin:left center;transition:opacity .2s,transform .2s;pointer-events:none}
 .pin:hover b,.pin:focus-visible b,.pin.sel b,.pin.hq b{opacity:1;transform:scale(calc(1 / var(--s)))}
+.pin.hq{z-index:4}
+.pin:hover,.pin:focus-visible,.pin.sel{z-index:5}
+.pin.hq b{left:auto;right:16px;transform-origin:right center}
 .pin:hover i,.pin:focus-visible i{background:#fff}
 .pin.sel i{background:#fff;box-shadow:0 0 0 4px #5CB8EB,0 0 24px 6px rgb(92 184 235 / .8)}
 .pin.dim i{background:#3B4B87;box-shadow:none}
@@ -149,28 +152,29 @@ nav (pill-hover) · &quot;Vraag het aan Marc&quot;-balk 320px (210px < 1280) met
   </div>
   <div class="mega" id="mm" hidden>
     <div class="wrap mega__in">
-      <div><h3>Op de drukleiding</h3><ul>
+      <div><h3>Water- en luchtfiltratie</h3><ul>
+        <li><a href="producten.html?serie=vacuum"><b>Vacuümdroger</b><span>Vrij en opgelost water, 30 l/min</span></a></li>
+        <li><a href="producten.html?serie=ws"><b>WS-serie</b><span>Olie-waterafscheiders</span></a></li>
+        <li><a href="producten.html?serie=quicktoron"><b>Quicktoron</b><span>Ontluchter, 9 tot 100 l/min</span></a></li></ul>
+        <h3>Bypassfiltratie bij lage druk</h3><ul>
+        <li><a href="producten.html?serie=ss"><b>SS- en SU-serie</b><span>Filterhuizen voor 2 tot 6 elementen</span></a></li></ul></div>
+      <div><h3>Filtratie op de druklijn</h3><ul>
         <li><a href="producten.html?serie=bu"><b>BU-serie</b><span>Bypassfilter op de drukleiding, zonder pomp</span></a></li>
         <li><a href="product.html?id=bu100e-wind"><b>BU-100E-Wind</b><span>Voor tandwielkasten van windturbines</span></a></li>
-        <li><a href="producten.html?serie=hp"><b>Stalen huizen HP</b><span>Voor (koel)compressoren</span></a></li></ul>
-        <h3>Bypass bij lage druk</h3><ul>
-        <li><a href="producten.html?serie=ss"><b>SS-serie</b><span>Stalen huizen, 2 tot 12 elementen</span></a></li></ul></div>
-      <div><h3>Offline met eigen pomp</h3><ul>
+        <li><a href="producten.html?serie=tr"><b>TR-serie (AL)</b><span>AL100 tot AL400, systemen tot 6 bar</span></a></li>
+        <li><a href="producten.html?serie=hp"><b>Stalen huizen HP</b><span>Voor (koel)compressoren</span></a></li></ul></div>
+      <div><h3>Offlinefiltratie met eigen pomp</h3><ul>
         <li><a href="producten.html?serie=se"><b>SE-serie</b><span>Stationair en aan de wand</span></a></li>
         <li><a href="producten.html?serie=se-mobile"><b>SE Mobile</b><span>Op wielen, ook High Flow</span></a></li>
         <li><a href="producten.html?serie=osca"><b>OSCA-serie</b><span>12 tot 100 l/min, grote volumes</span></a></li>
-        <li><a href="producten.html?cat=vullen"><b>Vulpompen</b><span>VP20: olie vullen en overpompen, 20 l/min</span></a></li></ul>
+        <li><a href="product.html?id=vp20"><b>Vulpompen</b><span>VP20: olie vullen en overpompen, 20 l/min</span></a></li></ul>
         <h3>Filterelementen</h3><ul>
         <li><a href="producten.html?cat=elementen"><b>Alle filterelementen</b><span>M, E, X, D, V100, WE en WG</span></a></li></ul></div>
-      <div><h3>Water, lucht en proces</h3><ul>
-        <li><a href="producten.html?serie=vacuum"><b>Vacuümdroger</b><span>Vrij en opgelost water, 30 l/min</span></a></li>
-        <li><a href="producten.html?serie=ws"><b>WS-serie</b><span>Olie-waterafscheiders</span></a></li>
-        <li><a href="producten.html?serie=quicktoron"><b>Quicktoron</b><span>Ontluchter, 9 tot 100 l/min</span></a></li></ul></div>
       <div class="mega__promo">
         <img src="img/elements.png" alt="" width="766" height="480">
         <h4>Welke filter past bij u?</h4>
         <p class="small muted">Vul uw gegevens in en vind de juiste unit.</p>
-        <a class="arrow" href="producten.html">Alle 73 producten <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        <a class="arrow" href="producten.html">Alle producten <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
         <a class="arrow" href="filtration-systembuilder.html"><span lang="en">Filtration Systembuilder</span> <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
       </div>
     </div>
@@ -192,7 +196,6 @@ nav (pill-hover) · &quot;Vraag het aan Marc&quot;-balk 320px (210px < 1280) met
         <li><a href="diensten.html#installatie"><b>Installatie en onderhoud</b><span>Bij u op de site</span></a></li>
         <li><a href="diensten.html"><b>Alle diensten</b><span>Van advies tot onderhoud ter plaatse</span></a></li></ul></div>
       <div><h3>Oplossingen</h3><ul class="mega__plain">
-        <li><a href="kb-filtratie.html"><b>Industriële oliefiltratie</b></a></li>
         <li><a href="kb-deeltjes.html"><b>Deeltjes filtreren</b></a></li>
         <li><a href="kb-water.html"><b>Water in olie</b></a></li>
         <li><a href="kb-varnish.html"><b>Varnish verwijderen</b></a></li>
@@ -293,7 +296,7 @@ nav (pill-hover) · &quot;Vraag het aan Marc&quot;-balk 320px (210px < 1280) met
         <span style="margin-top:var(--s-3)">KBO/BTW BE 0448.276.293</span>
       </address>
     </div>
-    <div><h2>Oplossingen</h2><ul><li><a href="kb-filtratie.html">Industriële oliefiltratie</a></li><li><a href="kb-varnish.html">Varnish verwijderen</a></li><li><a href="kb-water.html">Water in olie</a></li><li><a href="kb-deeltjes.html">Deeltjes filtreren</a></li><li><a href="kb-lucht.html">Lucht en schuim</a></li><li><a href="kb-bypass.html">Bypassfiltratie</a></li></ul></div>
+    <div><h2>Oplossingen</h2><ul><li><a href="oplossingen.html">Industriële oliefiltratie</a></li><li><a href="kb-varnish.html">Varnish verwijderen</a></li><li><a href="kb-water.html">Water in olie</a></li><li><a href="kb-deeltjes.html">Deeltjes filtreren</a></li><li><a href="kb-lucht.html">Lucht en schuim</a></li><li><a href="kb-bypass.html">Bypassfiltratie</a></li></ul></div>
     <div><h2>Producten</h2><ul><li><a href="producten.html?cat=elementen">Filterelementen</a></li><li><a href="producten.html?serie=bu">BU-serie</a></li><li><a href="producten.html?serie=se">SE-serie</a></li><li><a href="producten.html?serie=osca">OSCA-serie</a></li><li><a href="producten.html">Alle producten</a></li></ul></div>
     <div><h2>Diensten</h2><ul><li><a href="diensten.html">Alle diensten</a></li><li><a href="olieanalyse.html">Gratis olieanalyse</a></li><li><a href="filtration-systembuilder.html" lang="en">Filtration Systembuilder</a></li><li><a href="verhuur.html">Verhuur</a></li><li><a href="offerte.html">Offerte aanvragen</a></li><li><a href="besparingscalculator.html">Besparingscalculator</a></li><li><a href="faq.html">Veelgestelde vragen</a></li><li><a href="producten.html?cat=elementen">Elementen bestellen</a></li></ul></div>
     <div><h2>Bedrijf</h2><ul><li><a href="over-ons.html">Over ons</a></li><li><a href="vacatures.html">Vacatures</a></li><li><a href="netwerk.html">Distributeurs</a></li><li><a href="netwerk.html#dealer-worden">Word dealer</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.linkedin.com/company/10456623/">LinkedIn</a></li></ul></div>
@@ -325,7 +328,7 @@ prototype: webpagina-index + échte PDF’s per pagina uitgelezen (pdf.js, lazy)
 
 <div class="fab" data-annot="Contactknop · vast rechtsonder op elk scherm (vervangt de mobiele belbalk) · popup met 5 opties · Esc of klik buiten sluit · focus gaat naar de eerste optie">
   <div class="fab__pop" id="fab-pop" role="dialog" aria-labelledby="fab-h" hidden>
-    <div class="fab__who"><img src="img/team.jpg" alt="" width="44" height="44"><div><p id="fab-h">Hoe kunnen we helpen?</p><small>Het team van Triple R in Aartselaar</small></div></div>
+    <div class="fab__who"><img class="fab__logo" src="img/rrr-mark.svg" alt="" width="52" height="30"><div><p id="fab-h">Hoe kunnen we u helpen?</p></div></div>
     <ul>
       <li><a href="tel:+3238254647"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l1.8 4.6-2.3 1.5a11 11 0 0 0 6.4 6.4l1.5-2.3 4.6 1.8V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5z"/></svg><span><b>Bel ons</b><small>+32 (0)3 825 46 47</small></span></a></li>
       <li><a href="mailto:info@triple-r-europe.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6 8.5-6"/></svg><span><b>Mail ons</b><small>info@triple-r-europe.com</small></span></a></li>
@@ -353,9 +356,9 @@ prototype: webpagina-index + échte PDF’s per pagina uitgelezen (pdf.js, lazy)
   <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10.5h14M8.5 17l-2.5 4.5M15.5 17l2.5 4.5"/><circle cx="9" cy="13.75" r=".6"/><circle cx="15" cy="13.75" r=".6"/></symbol>
   <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 13.5l-8-4.5V4.5a1 1 0 0 0-2 0V9l-8 4.5V15l8-2.2v4.7l-2 1.5v1.5l3-.9 3 .9V19l-2-1.5v-4.7l8 2.2z"/></symbol>
 </svg>
-<script src="catalog.js?v=e3e6da6b"></script>
+<script src="catalog.js?v=1317b15b"></script>
 
-<script src="site.js?v=c161e665"></script>
+<script src="site.js?v=a1ec4aeb"></script>
 <script>
 (() => {
   const DATA = {"_bron": "Vestigingen en coördinaten: triple-r-europe.com/contact (dealerlijst + kaartmarkers, okt 2026). Bedrijfsnamen enkel ingevuld waar een publieke bron ze bevestigt; anders company=null en confirmed=false.", "europe": [{"id": "hq", "type": "hq", "country": "België", "cc": "BE", "city": "Aartselaar", "company": "Triple R Europe nv", "confirmed": true, "address": "Cleydaellaan 16, unit 8, 2630 Aartselaar", "phone": "+32 3 825 46 47", "email": "info@triple-r-europe.com", "website": "https://www.triple-r-europe.com", "lat": 51.1344849, "lng": 4.3874914, "bron": "triple-r-europe.com/contact", "x": 44.99, "y": 55.71}, {"id": "fi-partner", "type": "partner", "country": "Finland", "cc": "FI", "city": "Alaveteli (Kokkola)", "company": "TRIPLE R Finland Oy AB", "confirmed": true, "address": "Murikantie 2B, 68410 Alaveteli", "phone": "+358 40 025 8091", "lat": 63.8415002, "lng": 23.1250337, "bron": "triple-r-europe.com/contact", "x": 69.32, "y": 15.85}, {"id": "uk-inverurie", "type": "dealer", "country": "Verenigd Koninkrijk", "cc": "GB", "city": "Inverurie", "company": "ITC Hydraulic Services Ltd", "confirmed": true, "address": "The Garage, St. Katherines, Inverurie AB51 8SN", "phone": "+44 1651 891 626", "lat": 57.1498891, "lng": -2.0937528, "bron": "triple-r.co.uk", "x": 37.1, "y": 36.13}, {"id": "at-schwertberg", "type": "dealer", "country": "Oostenrijk", "cc": "AT", "city": "Schwertberg", "company": null, "confirmed": false, "lat": 48.2701488, "lng": 14.5764651, "x": 62.17, "y": 64.55}, {"id": "bg-sofia", "type": "dealer", "country": "Bulgarije", "cc": "BG", "city": "Sofia", "company": null, "confirmed": false, "lat": 42.6977082, "lng": 23.3218675, "x": 79.76, "y": 79.13}, {"id": "hr", "type": "dealer", "country": "Kroatië", "cc": "HR", "city": null, "company": null, "confirmed": false, "lat": 45.444995, "lng": 15.5028305, "x": 64.31, "y": 73.0}, {"id": "dk-fredensborg", "type": "dealer", "country": "Denemarken", "cc": "DK", "city": "Fredensborg", "company": null, "confirmed": false, "lat": 55.974684, "lng": 12.405835, "x": 57.73, "y": 41.32}, {"id": "fr-avignon", "type": "dealer", "country": "Frankrijk", "cc": "FR", "city": "Avignon", "company": null, "confirmed": false, "lat": 43.949317, "lng": 4.805528, "x": 44.39, "y": 77.58}, {"id": "fr-pessac", "type": "dealer", "country": "Frankrijk", "cc": "FR", "city": "Pessac", "company": null, "confirmed": false, "lat": 44.80583, "lng": -0.630386, "x": 34.49, "y": 73.74}, {"id": "fr-pontarlier", "type": "dealer", "country": "Frankrijk", "cc": "FR", "city": "Pontarlier", "company": null, "confirmed": false, "lat": 46.9041039, "lng": 6.354242, "x": 47.68, "y": 68.81}, {"id": "fr-anjou", "type": "dealer", "country": "Frankrijk", "cc": "FR", "city": "Saint-Barthélemy-d’Anjou", "company": null, "confirmed": false, "lat": 47.468607, "lng": -0.495751, "x": 35.68, "y": 65.74}, {"id": "fr-saintmalo", "type": "dealer", "country": "Frankrijk", "cc": "FR", "city": "Saint-Malo", "company": null, "confirmed": false, "lat": 48.649337, "lng": -2.025674, "x": 33.5, "y": 61.71}, {"id": "de-duisburg", "type": "dealer", "country": "Duitsland", "cc": "DE", "city": "Duisburg", "company": null, "confirmed": false, "lat": 51.4344079, "lng": 6.7623293, "x": 48.92, "y": 55.07}, {"id": "gr", "type": "dealer", "country": "Griekenland", "cc": "GR", "city": null, "company": null, "confirmed": false, "lat": 37.9838096, "lng": 23.7275388, "x": 82.57, "y": 93.07}, {"id": "hu", "type": "dealer", "country": "Hongarije", "cc": "HU", "city": null, "company": null, "confirmed": false, "lat": 47.497912, "lng": 19.040235, "x": 70.16, "y": 66.05}, {"id": "is-reykjavik", "type": "dealer", "country": "IJsland", "cc": "IS", "city": "Reykjavik", "company": null, "confirmed": false, "lat": 64.1466, "lng": -21.9426, "geo": "stadscentrum (geen marker op bronsite)", "x": 19.03, "y": 6.97}, {"id": "it-casazza", "type": "dealer", "country": "Italië", "cc": "IT", "city": "Casazza", "company": null, "confirmed": false, "lat": 45.7499136, "lng": 9.9083802, "x": 54.03, "y": 72.51}, {"id": "it-udine", "type": "dealer", "country": "Italië", "cc": "IT", "city": "Udine", "company": null, "confirmed": false, "lat": 46.0710668, "lng": 13.2345794, "x": 60.08, "y": 71.38}, {"id": "it-terrassa", "type": "dealer", "country": "Italië", "cc": "IT", "city": "Terrassa Padovana", "company": null, "confirmed": false, "lat": 45.2464845, "lng": 11.901382, "x": 57.71, "y": 73.98}, {"id": "pl-warsaw", "type": "dealer", "country": "Polen", "cc": "PL", "city": "Warschau", "company": null, "confirmed": false, "lat": 52.2296756, "lng": 21.0122287, "x": 71.78, "y": 51.24}, {"id": "pt-lisbon", "type": "dealer", "country": "Portugal", "cc": "PT", "city": "Lissabon", "company": null, "confirmed": false, "lat": 38.7222524, "lng": -9.1393366, "x": 15.31, "y": 88.08}, {"id": "sk-dubnica", "type": "dealer", "country": "Slowakije", "cc": "SK", "city": "Dubnica nad Váhom", "company": null, "confirmed": false, "lat": 48.9617553, "lng": 18.1709914, "x": 68.22, "y": 61.83}, {"id": "es-barcelona", "type": "dealer", "country": "Spanje", "cc": "ES", "city": "Barcelona", "company": null, "confirmed": false, "lat": 41.3873974, "lng": 2.168568, "x": 38.78, "y": 84.82}, {"id": "es-bilbao", "type": "dealer", "country": "Spanje", "cc": "ES", "city": "Bilbao", "company": null, "confirmed": false, "lat": 43.2630126, "lng": -2.9349852, "x": 29.61, "y": 77.58}, {"id": "es-madrid", "type": "dealer", "country": "Spanje", "cc": "ES", "city": "Madrid", "company": null, "confirmed": false, "lat": 40.4167754, "lng": -3.7037902, "x": 26.91, "y": 85.8}, {"id": "se-uddevalla", "type": "dealer", "country": "Zweden", "cc": "SE", "city": "Uddevalla", "company": null, "confirmed": false, "lat": 58.3498, "lng": 11.9356, "geo": "stadscentrum (geen marker op bronsite)", "x": 56.86, "y": 34.13}, {"id": "se-savsjo", "type": "dealer", "country": "Zweden", "cc": "SE", "city": "Sävsjö", "company": null, "confirmed": false, "lat": 57.3989958, "lng": 14.6658136, "x": 60.78, "y": 36.81}, {"id": "ch", "type": "dealer", "country": "Zwitserland", "cc": "CH", "city": null, "company": null, "confirmed": false, "lat": 47.057574, "lng": 6.9048017, "x": 48.68, "y": 68.39}, {"id": "nl", "type": "dealer", "country": "Nederland", "cc": "NL", "city": null, "company": null, "confirmed": false, "lat": 52.2574121, "lng": 6.7927725, "x": 49.06, "y": 52.57}, {"id": "uk-leeds", "type": "dealer", "country": "Verenigd Koninkrijk", "cc": "GB", "city": "Leeds", "company": null, "confirmed": false, "lat": 53.8008, "lng": -1.5491, "bron": "feedback Triple R, 12 nov 2026 (bedrijfsnaam nog te bevestigen)", "x": 36.54, "y": 46.34}, {"id": "no-sandnes", "type": "dealer", "country": "Noorwegen", "cc": "NO", "city": "Sandnes", "company": null, "confirmed": false, "lat": 58.8517, "lng": 5.7347, "bron": "feedback Triple R, 12 nov 2026 (bedrijfsnaam nog te bevestigen)", "x": 48.39, "y": 31.73}], "world": {"Azië en Oceanië": ["Australië (Morwell, Victoria)", "China", "India", "Japan", "Korea", "Singapore", "Taiwan", "Thailand"], "Amerika": ["Verenigde Staten (Naples, Florida)", "Canada", "Brazilië", "Mexico"]}};

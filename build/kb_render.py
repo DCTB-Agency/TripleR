@@ -1,5 +1,5 @@
 """Statische inhoud: kennispagina's, modellenlijsten en llms-bestanden (alles leesbaar zonder JavaScript)."""
-import html, re
+import html, os, re
 T = {
  'nl': dict(upd='Laatst bijgewerkt', by='Triple R Europe, oliefiltratiespecialist sinds 1992', rel='Lees ook', models='Modellen', model='Model', descr='Omschrijving', cta_h='Laat uw olie meten', cta='Vraag een gratis olieanalyse aan en krijg persoonlijk advies van een Triple R-specialist.', cta_b='Vraag een gratis olieanalyse aan', cta_c='Neem contact op', sp='Technische gegevens', arts='Artikelnummer', all='Alle modellen', all_s='Elk model met specificaties en datasheet.', topics='Alle onderwerpen', topics_s='Verdiep u in elk type vervuiling, in de techniek en in wat schone olie oplevert.', date='6 november 2026'),
  'en': dict(upd='Last updated', by='Triple R Europe, oil filtration specialist since 1992', rel='Read more', models='Models', model='Model', descr='Description', cta_h='Have your oil measured', cta='Request a free oil analysis and get personal advice from a Triple R specialist.', cta_b='Request a free oil analysis', cta_c='Get in touch', sp='Technical data', arts='Article number', all='All models', all_s='Every model with specifications and datasheet.', topics='All topics', topics_s='Explore each type of contamination, the technology and what clean oil delivers.', date='6 November 2026'),
@@ -119,8 +119,8 @@ SECTOR = {'zee': 's-marine', 'windenergie': 's-wind', 'luchtvaart': 's-lucht', '
           'staal & ijzer': 's-staal', 'autofabrikanten': 's-auto', 'hydraulische systemen': 's-hyd', 'petrochemisch': 's-petro', 'energie': 's-energie', 'transport': 's-transport'}
 SECTOR_IMG = {'s-marine': 'sec-marine.jpg', 's-wind': 'sec-wind.jpg', 's-lucht': 'sec-lucht.jpg', 's-spoor': 'sec-spoor.jpg', 's-bouw': 'sec-bouw.jpg', 's-papier': 'sec-papier.jpg',
               's-staal': 'sec-staal.jpg', 's-auto': 'sec-auto.jpg', 's-hyd': 'sec-hyd.jpg', 's-petro': 'sec-petro.jpg', 's-energie': 'sec-energie.jpg', 's-transport': 'sec-transport.jpg'}
-SERIES_PAGE = [('bu', 'p-bu'), ('se', 'p-se'), ('osca', 'p-osca'), ('ws', 'p-ws'), ('ss', 'p-ss'), ('quicktoron', 'p-qt'), ('vacu', 'p-vac'), ('element', 'p-el')]
-PAGE_IMG = {'p-bu': 'BU-Series.png', 'p-se': 'se.png', 'p-osca': 'osca.png', 'p-ws': 'ws.png', 'p-ss': 'ss.png', 'p-qt': 'quicktoron.png', 'p-vac': 'vacuum.png', 'p-el': 'elements.png'}
+SERIES_PAGE = [('bu', 'p-bu'), ('se mobile', 'p-sem'), ('se', 'p-se'), ('tr-serie', 'p-tr'), ('su-serie', 'p-ss'), ('osca', 'p-osca'), ('ws', 'p-ws'), ('ss', 'p-ss'), ('quicktoron', 'p-qt'), ('vacu', 'p-vac'), ('element', 'p-el')]
+PAGE_IMG = {'p-bu': 'bu100e.png', 'p-tr': 'al100.png', 'p-se': 'se400e-bh.jpg', 'p-sem': 'se100e-mh.png', 'p-osca': 'osca-ss305-2r.jpg', 'p-ws': 'ws.png', 'p-ss': 'ss.png', 'p-qt': 'quicktoron.png', 'p-vac': 'vacuum.png', 'p-el': 'elements.png'}
 SERIES_IMG = {'el-v': 'v100-element.jpg'}
 JUNK = re.compile(r'verplichte velden|required fields|champs obligatoires|Pflichtfelder|^Laden Sie die Fallstudie herunter$|^Download de casestudy van$|^Download the case study|^Téléchargez l', re.I)
 
@@ -195,11 +195,31 @@ def page_cards(keys, l, route, KB):
     return f'<ul class="tcards">{li}</ul>'
 
 
+
+def _landscape(f):
+    """True als een JPEG in design/img liggend of bijna vierkant is (leest de SOF-header, zonder Pillow)."""
+    import struct
+    try:
+        with open(os.path.join('img', f), 'rb') as fh:
+            fh.read(2)
+            while True:
+                m = fh.read(2)
+                if len(m) < 2 or m[0] != 0xFF:
+                    return False
+                n = struct.unpack('>H', fh.read(2))[0]
+                if m[1] in (0xC0, 0xC1, 0xC2):
+                    h, w = struct.unpack('>xHH', fh.read(5))
+                    return w >= 0.9 * h  # liggend of bijna vierkant
+                fh.seek(n - 2, 1)
+    except OSError:
+        return False
+
 def model_cards(prods, l, url, cat=None):
     def im(p):
         s = p.get('series')
         return SERIES_IMG.get(s) or p.get('img') or ((cat or {}).get('series', {}).get(s, {}).get('img')) or 'elements.png'
-    li = ''.join(f'<li><a class="mcard" href="{url(p)}"><span class="mcard__img"><img src="img/{im(p)}" alt="" loading="lazy"></span><span class="mcard__b"><b>{e(p["n"])}</b><span>{e(p["s"])}</span></span></a></li>' for p in prods)
+    ph = lambda f: ' mcard__img--photo' if f.endswith('.jpg') and not f.startswith(('v100', 'se100e')) and _landscape(f) else ''
+    li = ''.join(f'<li><a class="mcard" href="{url(p)}"><span class="mcard__img{ph(im(p))}"><img src="img/{im(p)}" alt="" loading="lazy"></span><span class="mcard__b"><b>{e(p["n"])}</b><span>{e(p["s"])}</span></span></a></li>' for p in prods)
     return f'<ul class="mcards">{li}</ul>'
 
 
