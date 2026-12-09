@@ -143,8 +143,8 @@ Inhoud die op de site staat, maar nog door Triple R bevestigd moet worden. De ma
 - **Foto's van Maxim (30/11)** gekoppeld: SE400E-BH, SE400E-MH, CS-SS305-H114-1R, CS-SS305-H114-2R, CS-SU103-H114-2R en CS-SU103-H114-3R. **SE100E-MH** is als model toegevoegd (artikelnummer SE100 MH-1OS), met de gegevens van oilcleaner.eu (TRIS): er is geen Triple R-datasheet voor dit model. De modelpagina noemt het olievolume (750 l) "datasheet"; graag bevestigen. Nog zonder eigen foto: SE100E-BH, SE200E-BH, SE600E-BH, SE200E-MH, SE200E High Flow, CS-SU102-H114-2R en CS-SS306-H80-2R.
 - **VP20 (vulpomp)** staat onder "Offlinefiltratie met eigen pomp"; foto, artikelnummer en datasheet ontbreken nog.
 - **Industriële oliefiltratie** is samengevoegd met Oplossingen (blok "Oliefiltratie wordt oliebeheer"); de oude URL's verwijzen door naar Oplossingen.
-- **Homepage**: de knop "Oplossingen" bij "1 filterelement tegen 3 soorten vervuiling" gaat nu naar Producten; het label is ongewijzigd. Hernoemen naar "Producten"?
-- **Logo's in de vertrouwensbalk**: 13 logo's van Wikimedia Commons en engelglobal.com, monochroom weergegeven. **Battenfeld** staat nog als tekst: graag een logobestand (SVG) aanleveren. Everllence gebruikt het logo van 2025.
+- **Homepage**: de knop bij "1 filterelement tegen 3 soorten vervuiling" heet nu "Producten" en gaat naar de productpagina.
+- **Logo's in de vertrouwensbalk**: 13 logo's van Wikimedia Commons en engelglobal.com, monochroom weergegeven. **Battenfeld**: klassiek woordmerk (worldvectorlogo.com), zonder de ondertitel "Injection Molding Technology". De Wittmann-groep gebruikt sinds 2021 één WITTMANN-logo voor alle productlijnen; wil Triple R liever dat logo? Everllence gebruikt het logo van 2025.
 
 ## Foto's van Maxim, tweede reeks (09/12/2026)
 - Gekoppeld: AL200, AL300 en AL400 (vervangen de TRIS-foto's), SE100E-WH (vervangt de 3D-weergave) en SE200E-MH.
