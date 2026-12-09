@@ -220,8 +220,8 @@ def rewrite_links(s, lang):
     s = re.sub(r'product\.html\?id=\$\{([^}]*)\}', lambda m: f'/{lang}/{PRODUCTS_SLUG[lang]}/${{{m.group(1)}}}/', s)
     s = re.sub(r'(?<![\w/.-])product\.html\?id=([\w-]+)(?=["\'`#])', lambda m: f'/{lang}/{PRODUCTS_SLUG[lang]}/{m.group(1)}/', s)
     s = re.sub(r"'product\.html\?id=' \+ ([\w.]+)",lambda m: f"'/{lang}/{PRODUCTS_SLUG[lang]}/' + {m.group(1)} + '/'", s)
-    SER = {'bu': 'p-bu', 'se': 'p-se', 'osca': 'p-osca', 'tr': 'p-tr', 'ss': 'p-ss', 'ws': 'p-ws', 'quicktoron': 'p-qt', 'vacuum': 'p-vac', 'centrifuges': 'p-cen'}
-    s = re.sub(r'(?<![\w/.-])producten\.html\?serie=(\w+)(?=["\'`])', lambda m: route(SER[m.group(1)], lang) if m.group(1) in SER else m.group(0), s)
+    SER = {'bu': 'p-bu', 'se': 'p-se', 'se-mobile': 'p-sem', 'osca': 'p-osca', 'tr': 'p-tr', 'ss': 'p-ss', 'su': 'p-ss', 'ws': 'p-ws', 'quicktoron': 'p-qt', 'vacuum': 'p-vac', 'centrifuges': 'p-cen'}
+    s = re.sub(r'(?<![\w/.-])producten\.html\?serie=([\w-]+)(?=["\'`])', lambda m: route(SER[m.group(1)], lang) if m.group(1) in SER else m.group(0), s)
     s = re.sub(r'(?<![\w/.-])producten\.html\?cat=elementen(?=["\'`])', lambda m: route('p-el', lang), s)
     names = '|'.join(re.escape(p) for p in list(PAGES) + list(KB))
     s = re.sub(rf'(?<![\w/.-])({names})\.html', lambda m: route(m.group(1), lang), s)
@@ -415,14 +415,13 @@ for _l in LANGS[3:]:
         CRUMB[_k][_l] = _v
 
 
-KB_IMG = {'kb-filtratie': 'industry.jpg', 'kb-varnish': 'sludge.jpg', 'kb-water': 'water-drops.jpg', 'kb-deeltjes': 'particles.jpg', 'kb-lucht': 'air-bubbles.jpg',
+KB_IMG = {'kb-varnish': 'sludge.jpg', 'kb-water': 'water-drops.jpg', 'kb-deeltjes': 'particles.jpg', 'kb-lucht': 'air-bubbles.jpg',
           'kb-bypass': 'element-change.jpg', 'kb-schoon': 'oil-gold.jpg', 'kb-analyse': 'oil-samples.jpg', 'kb-beheer': 'engineering.jpg', 'kb-techniek': 'element-cut.png',
           'kb-rendement': 'sec-wind.jpg', 'kb-tribologie': 'engine.jpg'}
 
 
 EXTRA_IND = {'p-qt': ['s-marine']}
-ZZ_IMG = {'kb-filtratie': ['industry.jpg', 'engineering.jpg', 'element-cut.png', 'oil-samples.jpg', 'sec-hyd.jpg', 'element-change.jpg', 'oil-gold.jpg'],
-          'kb-bypass': ['element-cut.png', 'engineering.jpg', 'element-change.jpg'],
+ZZ_IMG = {'kb-bypass': ['element-cut.png', 'engineering.jpg', 'element-change.jpg'],
           'kb-analyse': ['oil-samples.jpg', 'particles.jpg', 'engineering.jpg', 'water-drops.jpg', 'element-cut.png', 'oil-gold.jpg', 'industry.jpg'],
           'kb-beheer': ['engineering.jpg', 'oil-samples.jpg', 'element-change.jpg', 'industry.jpg'],
           'kb-schoon': ['oil-gold.jpg', 'element-cut.png', 'engineering.jpg'],

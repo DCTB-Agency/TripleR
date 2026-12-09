@@ -486,3 +486,46 @@ De vragen, de antwoorden en uw beoordeling met een duimpje worden zonder contact
 . We gebruiken ze om Marc te verbeteren en om te zien welke informatie op onze site ontbreekt. ¦ . We use them to improve Marc and to see which information is missing from our site. ¦ . Nous les utilisons pour améliorer Marc et voir quelles informations manquent sur notre site.
 Vindt Marc geen antwoord en stuurt u uw vraag via het formulier naar een specialist, dan gaan uw gegevens rechtstreeks naar Triple R, zoals bij onze andere formulieren, en niet naar Kigumi. ¦ If Marc cannot find an answer and you send your question to a specialist via the form, your details go directly to Triple R, as with our other forms, and not to Kigumi. ¦ Si Marc ne trouve pas de réponse et que vous envoyez votre question à un spécialiste via le formulaire, vos données sont transmises directement à Triple R, comme pour nos autres formulaires, et non à Kigumi.
 Hoe kunnen we u helpen? ¦ How can we help you? ¦ Comment pouvons-nous vous aider ?
+
+# Productupdate november 2026: menu, SU-/TR-serie, oplossingen
+Water- en luchtfiltratie ¦ Water and air filtration ¦ Filtration de l'eau et de l'air
+Vacuümdrogers, olie-waterafscheiders en ontluchters. ¦ Vacuum dehydrators, oil-water separators and de-aerators. ¦ Déshydrateurs sous vide, séparateurs huile-eau et désaérateurs.
+Bypassfiltratie bij lage druk ¦ Low-pressure bypass filtration ¦ Filtration en dérivation basse pression
+Filtratie op de druklijn ¦ Filtration on the pressure line ¦ Filtration sur la conduite de pression
+Offlinefiltratie met eigen pomp ¦ Offline filtration with its own pump ¦ Filtration offline avec pompe intégrée
+Filterhuizen voor smeersystemen en filterinstallaties tot enkele bar. ¦ Filter housings for lubrication systems and filter rigs up to a few bar. ¦ Carters de filtre pour systèmes de lubrification et installations de filtration jusqu'à quelques bars.
+SU-serie ¦ SU series ¦ Série SU
+TR-serie ¦ TR series ¦ Série TR
+Roestvaststalen bypassfilterhuizen met 2 of 3 elementen, op de bestaande druk. ¦ Stainless steel bypass filter housings with 2 or 3 elements, on the existing pressure. ¦ Carters de filtre en dérivation en inox à 2 ou 3 éléments, sur la pression existante.
+Stalen filterhuizen met 5 of 6 elementen, voor hoge debieten. ¦ Steel filter housings with 5 or 6 elements, for high flow rates. ¦ Carters de filtre en acier à 5 ou 6 éléments, pour débits élevés.
+Olievolume ¦ Oil volume ¦ Volume d'huile
+Motorolievolume ¦ Engine oil volume ¦ Volume d'huile moteur
+Max. debiet ¦ Max. flow rate ¦ Débit max.
+AL100 tot AL400, systemen tot 6 bar ¦ AL100 to AL400, systems up to 6 bar ¦ AL100 à AL400, systèmes jusqu'à 6 bar
+TR-serie (AL) ¦ TR series (AL) ¦ Série TR (AL)
+Filterhuizen voor 2 tot 6 elementen ¦ Filter housings for 2 to 6 elements ¦ Carters de filtre pour 2 à 6 éléments
+SS- en SU-serie ¦ SS and SU series ¦ Séries SS et SU
+SS- en SU-serie filterhuizen ¦ SS and SU series filter housings ¦ Carters de filtre séries SS et SU
+180 cSt bij 40 °C ¦ 180 cSt at 40 °C ¦ 180 cSt à 40 °C
+tot 1.200 l ¦ up to 1,200 l ¦ jusqu'à 1 200 l
+tot 1.800 l ¦ up to 1,800 l ¦ jusqu'à 1 800 l
+Aluminium bypassfilter met 1 element, voor motorolie en systemen tot 6 bar. ¦ Aluminium bypass filter with 1 element, for engine oil and systems up to 6 bar. ¦ Filtre en dérivation en aluminium à 1 élément, pour huile moteur et systèmes jusqu'à 6 bar.
+Aluminium bypassfilter met 2 elementen, voor motorolie en systemen tot 6 bar. ¦ Aluminium bypass filter with 2 elements, for engine oil and systems up to 6 bar. ¦ Filtre en dérivation en aluminium à 2 éléments, pour huile moteur et systèmes jusqu'à 6 bar.
+Aluminium bypassfilter met 3 elementen, voor motorolie en systemen tot 6 bar. ¦ Aluminium bypass filter with 3 elements, for engine oil and systems up to 6 bar. ¦ Filtre en dérivation en aluminium à 3 éléments, pour huile moteur et systèmes jusqu'à 6 bar.
+Aluminium bypassfilter met 4 elementen, voor motorolie en systemen tot 6 bar. ¦ Aluminium bypass filter with 4 elements, for engine oil and systems up to 6 bar. ¦ Filtre en dérivation en aluminium à 4 éléments, pour huile moteur et systèmes jusqu'à 6 bar.
+Roestvaststalen bypassfilterhuis met 2 elementen, aangesloten op de bestaande druk tot 6 bar. ¦ Stainless steel bypass filter housing with 2 elements, connected to the existing pressure up to 6 bar. ¦ Carter de filtre en dérivation en inox à 2 éléments, raccordé sur la pression existante jusqu'à 6 bar.
+Roestvaststalen bypassfilterhuis met 3 elementen, aangesloten op de bestaande druk tot 5 bar. ¦ Stainless steel bypass filter housing with 3 elements, connected to the existing pressure up to 5 bar. ¦ Carter de filtre en dérivation en inox à 3 éléments, raccordé sur la pression existante jusqu'à 5 bar.
+Oliefiltratie wordt oliebeheer ¦ Oil filtration becomes oil management ¦ La filtration de l'huile devient la gestion de l'huile
+De olie en de systeemfilters af en toe vervangen is geen garantie voor schone olie. Met onze filtratiesystemen en ons oliebeheerprogramma houdt u de olie continu proper. ¦ Changing the oil and the system filters from time to time is no guarantee of clean oil. With our filtration systems and oil management programme, your oil stays clean all the time. ¦ Remplacer de temps en temps l'huile et les filtres du système ne garantit pas une huile propre. Avec nos systèmes de filtration et notre programme de gestion de l'huile, votre huile reste propre en continu.
+Beslissingen op basis van metingen ¦ Decisions based on measurements ¦ Des décisions fondées sur des mesures
+Onze filtratiespecialist neemt een oliestaal voor en na de reiniging. De voorgestelde oplossing garandeert schone olie. ¦ Our filtration specialist takes an oil sample before and after cleaning. The proposed solution guarantees clean oil. ¦ Notre spécialiste de la filtration prélève un échantillon d'huile avant et après le nettoyage. La solution proposée garantit une huile propre.
+Olie reinigen is 50% goedkoper dan verversen ¦ Cleaning oil is 50% cheaper than changing it ¦ Nettoyer l'huile coûte 50 % de moins que la vidanger
+Bij een olieverversing gooit u olie weg omdat ze vuil is, niet omdat ze slecht is. Met ons filtratiesysteem en oliebeheerprogramma hoeft dat niet meer. ¦ When you change oil, you throw it away because it is dirty, not because it is bad. With our filtration system and oil management programme, that is no longer necessary. ¦ Lors d'une vidange, vous jetez l'huile parce qu'elle est sale, pas parce qu'elle est mauvaise. Avec notre système de filtration et notre programme de gestion de l'huile, ce n'est plus nécessaire.
+Betrouwbaardere machines ¦ More reliable machines ¦ Des machines plus fiables
+Na een olieverversing blijven deeltjes, water en oxidatieresten achter in slangen en tank. Ons oliebeheerprogramma reinigt het volledige systeem. ¦ After an oil change, particles, water and oxidation residues stay behind in hoses and tank. Our oil management programme cleans the entire system. ¦ Après une vidange, des particules, de l'eau et des résidus d'oxydation restent dans les flexibles et le réservoir. Notre programme de gestion de l'huile nettoie l'ensemble du système.
+Meer productie ¦ More production ¦ Plus de production
+Onze filtratiesystemen reinigen uw olie terwijl uw machines blijven draaien. Geen stilstand voor onderhoud betekent meer productie. ¦ Our filtration systems clean your oil while your machines keep running. No downtime for maintenance means more production. ¦ Nos systèmes de filtration nettoient votre huile pendant que vos machines tournent. Pas d'arrêt pour l'entretien, c'est plus de production.
+BU100E/BU200E/BU300E, SE100 tot SE600, AL100 en TR-serie, OSCA AL-serie, SU102, SU103, AL100-HP ¦ BU100E/BU200E/BU300E, SE100 to SE600, AL100 and TR series, OSCA AL series, SU102, SU103, AL100-HP ¦ BU100E/BU200E/BU300E, SE100 à SE600, AL100 et série TR, série OSCA AL, SU102, SU103, AL100-HP
+Mobiele oliereiniger met 1 AL100-huis, voor hydraulische olie. ¦ Mobile oil cleaner with 1 AL100 housing, for hydraulic oil. ¦ Épurateur d'huile mobile avec 1 carter AL100, pour huile hydraulique.
+tot 750 l ¦ up to 750 l ¦ jusqu'à 750 l
+aluminium ¦ aluminium ¦ aluminium

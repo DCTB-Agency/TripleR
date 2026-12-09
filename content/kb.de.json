@@ -443,148 +443,6 @@
 "Bei viel Varnish verklebt der Schieber vollständig. Auch Metallpartikel können sich in den engen Toleranzen festsetzen und das Ventil ganz blockieren."
 ]
 ],
-"kb-filtratie": [
-[
-"p",
-"Die Industrie läuft auf einem Ölfilm von weniger als 10 µm. Dieser hauchdünne Ölfilm sorgt für eine einwandfreie Schmierung Ihrer Hydraulikmaschinen und Getriebe. Die Praxis zeigt, dass über 70 % aller Hydraulikmaschinen stark verschmutzt sind (> NAS 9, > ISO 21/18/16) – eine einwandfreie Schmierung verlangt aber 100 % sauberes Öl. Zeit, Öl zu reinigen."
-],
-[
-"h2",
-"Das Ergebnis unserer Ölfiltrationssysteme"
-],
-[
-"p",
-"Sauberes Öl verringert Verschleiß, Pumpen- und Ventilausfälle, Leckagen, Maschinenstillstand und die Häufigkeit von Ölwechseln – vor allem aber Produktivitäts- und Produktionsverluste."
-],
-[
-"p",
-"Wirksames Ölmanagement ist entscheidend. Öl und Systemfilter von Zeit zu Zeit zu wechseln, ist keine Garantie für sauberes Öl."
-],
-[
-"p",
-"Mit unseren Ölfiltrationssystemen und unserem Ölmanagementprogramm sorgen wir für dauerhaft einwandfrei sauberes Öl – zu 50 % Ihrer heutigen Ölkosten."
-],
-[
-"h2",
-"Aus Ölfiltration wird Ölmanagement"
-],
-[
-"h3",
-"Entscheidungen auf Basis von Daten"
-],
-[
-"p",
-"Unser Filtrationsspezialist nimmt vor und nach der Reinigung eine Ölprobe. Die vorgeschlagene Lösung garantiert sauberes Öl."
-],
-[
-"h3",
-"Öl reinigen ist 50 % günstiger als Öl wechseln"
-],
-[
-"p",
-"Beim Ölwechsel werfen Sie Öl weg, weil es verschmutzt ist – nicht, weil es schlecht ist. Unsere industriellen Filtrationssysteme und unser Ölmanagementprogramm ersparen Ihnen das Wegwerfen von verschmutztem Öl."
-],
-[
-"h3",
-"Höhere Maschinenzuverlässigkeit"
-],
-[
-"p",
-"Bei regelmäßigen Ölwechseln bleiben Feststoffpartikel, Wasser und Oxidationsprodukte in den Schläuchen und im Tank zurück. Verschmutztes Öl führt früher oder später zu Maschinenausfällen und Produktionsverlust. Unser Ölmanagementprogramm reinigt das gesamte System."
-],
-[
-"h3",
-"Höhere Produktionsleistung"
-],
-[
-"p",
-"Die industriellen Filtrationssysteme reinigen Ihr Öl, während Ihre Maschinen weiterlaufen. Kein Stillstand für die Wartung bedeutet mehr Produktion."
-],
-[
-"h3",
-"Im Dienst der Umwelt"
-],
-[
-"p",
-"Ein Ölmanagementprogramm vermeidet die Verschwendung von wertvollem Öl. Das schont die Umwelt und senkt Ihre Wartungskosten."
-],
-[
-"h2",
-"Triple R-Ölfilter sind dafür gemacht, Öl zu reinigen"
-],
-[
-"p",
-"Hohe Effizienz. Erstklassige Qualität. Ein breites Sortiment für alle Anwendungen rund um Öl."
-],
-[
-"p",
-"Das Filtrationskonzept entfernt Feststoffpartikel, Schmutz und Abrieb, Varnish und Wasser wirksam, und unser Quicktoron beseitigt Luftblasen. So verlängert es die Lebensdauer des Öls erheblich und senkt Wartungskosten und Produktionsstillstand um bis zu 80 %."
-],
-[
-"p",
-"Damit senken Triple R-Systeme den Ölverbrauch deutlich und verringern die CO₂-Emissionen spürbar."
-],
-[
-"p",
-"Feststoffpartikel"
-],
-[
-"p",
-"Varnish"
-],
-[
-"p",
-"Wasser"
-],
-[
-"p",
-"Luftblasen"
-],
-[
-"h2",
-"Schluss mit Maschinenausfällen"
-],
-[
-"p",
-"Ölbetriebene Maschinen fallen früher oder später durch Oxidationsprodukte wie Varnish aus. Herkömmliche Filter können diese Stoffe nicht entfernen; die speziellen Ölreiniger von Triple R entfernen Oxidationsprodukte zuverlässig aus dem Öl."
-],
-[
-"h2",
-"Unsere Ölfiltrationssysteme bieten Lösungen für"
-],
-[
-"h2",
-"Filtration von Hydrauliköl und Schmieröl"
-],
-[
-"p",
-"Verunreinigungen im Öl von Hydraulik- und Schmiersystemen verursachen bis zu 80 % aller Maschinenausfälle und Produktionsstopps."
-],
-[
-"h2",
-"Nebenstrom-Ölfiltration"
-],
-[
-"p",
-"Triple R-Nebenstromfilter reinigen Öl vollständig: Sie entfernen Feststoffpartikel, Schlamm, Varnish und Wasser aus allen Arten von Industrieöl."
-],
-[
-"h2",
-"Die besten Ölfiltrationssysteme"
-],
-[
-"p",
-"Triple R-Filter nutzen eine patentierte, kostengünstige Mikrofiltrationstechnik, die Verunreinigungen entfernt, die andere Systeme nicht einmal erkennen."
-],
-[
-"h2",
-"Wie können wir Sie beim Ölmanagement unterstützen?"
-],
-[
-"p",
-"\"*\" kennzeichnet Pflichtfelder"
-]
-],
 "kb-lucht": [
 [
 "p",
@@ -1165,6 +1023,80 @@
 "Hydrauliksysteme"
 ]
 ],
+"p-tr": [
+[
+"li",
+"Sehr kompakte und leichte Nebenstrom-Ölreiniger, speziell für die Reinigung von Motoröl aus Dieselmotoren und Stromaggregaten entwickelt."
+],
+[
+"li",
+"Entfernt wirksam alle Partikel, die herkömmliche Filter nicht erfassen, und reinigt das Öl vollständig: Feststoffpartikel (Ruß, Metallpartikel) werden entfernt, Wasser aufgenommen, Schlamm beseitigt und übermäßige Oxidation vermieden."
+],
+[
+"li",
+"Besonders wertvoll beim Betrieb mit Biokraftstoff: Er vermischt sich mit dem Motoröl und bildet harzartige Stoffe, die dem Motor schaden. Triple R reinigt das Öl, stabilisiert seinen Zustand und verhindert so Schlamm und Harzbildung."
+],
+[
+"li",
+"Niedrige Betriebskosten, einfache Installation und Wartung."
+],
+[
+"li",
+"Auch für Schmiersysteme, Getriebe und Maschinen mit einem Systemdruck unter 6 bar geeignet, zum Beispiel Windkraftanlagen, Getriebe und Extruder."
+],
+[
+"h2",
+"Flexible Größen für jedes Ölvolumen"
+],
+[
+"p",
+"Je größer der Motor, desto mehr Filterkapazität brauchen Sie. Mit AL100 bis AL400 (1 bis 4 Elemente) finden wir für jedes Ölvolumen eine passende Lösung."
+],
+[
+"h2",
+"Windkraftanlagen"
+],
+[
+"p",
+"Wir bieten eine kosteneffiziente Lösung für das Getriebe und für das Hydrauliksystem Ihrer Windkraftanlage."
+],
+[
+"p",
+"Sprechen Sie mit unseren Spezialisten über die Möglichkeiten für Ihre Anlage."
+],
+[
+"h2",
+"Branchen, in denen Sie die TR-Serie einsetzen"
+],
+[
+"h3",
+"Schifffahrt"
+],
+[
+"h3",
+"Windenergie"
+],
+[
+"h3",
+"Energie"
+],
+[
+"h3",
+"Luftfahrt"
+],
+[
+"h3",
+"Transport"
+],
+[
+"h3",
+"Baumaschinen"
+],
+[
+"h3",
+"Papierindustrie"
+]
+],
 "p-el": [
 [
 "p",
@@ -1658,26 +1590,6 @@
 ],
 [
 "h2",
-"Mobile Ausführung"
-],
-[
-"p",
-"Ein mobiler Ölreiniger ist ideal für Service- und Wartungseinsätze oder zum Filtern von Neuöl."
-],
-[
-"p",
-"Wir haben einen sehr handlichen mobilen Wagen gebaut, der sich für viele Anwendungen und Serviceaufgaben eignet."
-],
-[
-"p",
-"Die mobile SE-Einheit ist auch mit automatischem Partikelzähler erhältlich."
-],
-[
-"p",
-"ANSCHLIESSEN – PRÜFEN – REINIGEN!"
-],
-[
-"h2",
 "SE-Sonderausführungen: flexible Aufstellung"
 ],
 [
@@ -1725,10 +1637,84 @@
 "Hydrauliksysteme"
 ]
 ],
+"p-sem": [
+[
+"li",
+"Kompakter mobiler Nebenstrom-Ölreiniger auf Rädern, mit eigener Motor-Pumpen-Einheit."
+],
+[
+"li",
+"Ideal für die Wartung, kombiniert mit unseren i-OC-Systemen zur Partikelüberwachung."
+],
+[
+"li",
+"Niedrige Betriebskosten, einfach anzuschließen und zu bewegen."
+],
+[
+"li",
+"3-in-1-Ölreinigung: entfernt Feststoffpartikel, nimmt Wasser auf und holt Schlamm und Oxidationsrückstände aus dem Öl."
+],
+[
+"li",
+"Auch mit 4 Filtergehäusen oder mit SS- und SU-Filtergehäusen erhältlich, für höhere Durchflüsse."
+],
+[
+"h2",
+"Typische Anwendungen"
+],
+[
+"li",
+"Öl bei Service- und Wartungseinsätzen reinigen."
+],
+[
+"li",
+"Alle Hydrauliksysteme mit schmutzempfindlichen Pumpen, Proportional- und Servoventilen."
+],
+[
+"li",
+"Auch für Diesel, hochviskoses Öl und Wasser-Glykol erhältlich."
+],
+[
+"h2",
+"Anschließen, prüfen, reinigen"
+],
+[
+"p",
+"Ein mobiler Ölreiniger ist ideal für Service- und Wartungseinsätze oder zum Filtern von Neuöl."
+],
+[
+"p",
+"Wir haben einen sehr handlichen mobilen Wagen gebaut, der sich für viele Anwendungen und Serviceaufgaben eignet."
+],
+[
+"p",
+"Die mobile SE-Einheit ist auch mit automatischem Partikelzähler erhältlich."
+],
+[
+"h2",
+"Auf Anfrage"
+],
+[
+"li",
+"Ausführungen für Schmieröl, Diesel oder Wasser-Glykol."
+],
+[
+"li",
+"Motor mit 24 V oder 100 V x 1 / 200 V x 3 bei 60 Hz."
+],
+[
+"li",
+"ATEX-Ausführung."
+]
+],
 "p-ss": [
 [
 "li",
-"Kompakte Gehäuse aus Kohlenstoffstahl für 2, 3, 4, 5 oder 6 Filterelemente."
+"SU-Serie: Filtergehäuse aus Edelstahl mit 2 (SU102) oder 3 (SU103) Elementen, im Nebenstrom am vorhandenen Druck angeschlossen."
+],
+[
+"li",
+"SS-Serie: kompakte Gehäuse aus Kohlenstoffstahl für 5 oder 6 Filterelemente."
 ],
 [
 "li",
@@ -1740,7 +1726,7 @@
 ],
 [
 "li",
-"In 4 Größen erhältlich und mit allen Triple R-Elementserien bestückbar."
+"In mehreren Größen erhältlich und mit allen Triple R-Elementserien bestückbar."
 ],
 [
 "li",

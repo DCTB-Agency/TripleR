@@ -23,6 +23,9 @@
 @keyframes ping{to{transform:scale(2.6);opacity:0}}
 .pin b{position:absolute;left:12px;top:-11px;white-space:nowrap;font:600 12px var(--font-sans);color:#fff;background:rgb(8 10 36 / .85);padding:3px 8px;border-radius:8px;opacity:0;transform:translateX(-4px) scale(calc(1 / var(--s)));transform-origin:left center;transition:opacity .2s,transform .2s;pointer-events:none}
 .pin:hover b,.pin:focus-visible b,.pin.sel b,.pin.hq b{opacity:1;transform:scale(calc(1 / var(--s)))}
+.pin.hq{z-index:4}
+.pin:hover,.pin:focus-visible,.pin.sel{z-index:5}
+.pin.hq b{left:auto;right:16px;transform-origin:right center}
 .pin:hover i,.pin:focus-visible i{background:#fff}
 .pin.sel i{background:#fff;box-shadow:0 0 0 4px #5CB8EB,0 0 24px 6px rgb(92 184 235 / .8)}
 .pin.dim i{background:#3B4B87;box-shadow:none}

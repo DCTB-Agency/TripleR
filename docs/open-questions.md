@@ -134,3 +134,20 @@ Inhoud die op de site staat, maar nog door Triple R bevestigd moet worden. De ma
 - **Bewaartermijn vragen aan Marc**: de privacyverklaring vermeldt "maximaal 12 maanden" (voorstel uit de briefing, gemarkeerd als te bevestigen). Triple R en Kigumi bevestigen de termijn in de verwerkersovereenkomst; daarna de markering weghalen.
 - **Verwerkersovereenkomst** Kigumi–Triple R (met Google Cloud/Vertex AI EU als subverwerker): voorwaarde voor de livegang van Marc AI.
 - De privacyverklaring is geen juridisch advies: laat de tekst over Marc nalezen door wie bij Triple R de AVG opvolgt.
+
+## Productupdate, menu en logo's (30/11/2026)
+- **SU102 en SU103** (voorheen SS102/SS103): gegevens en foto's van oilcleaner.eu (TRIS), want er is geen SU-datasheet van Triple R Europe. Max. druk SU102: 6 bar in de specificaties, 5 bar in de tekst; afmetingen zonder eenheid (wij lezen 23 x 60 cm en 23 x 74 cm). Graag een SU-datasheet.
+- **TR-serie (AL100 tot AL400)** staat op vraag onder "Filtratie op de druklijn". De datasheet TR-2019 spreekt van systemen tot 6 bar en motorolie; TRIS vermeldt voor hydrauliek een hoger debiet (4/6/8 l/min) en olievolume (1.200/1.800/2.250 l). Op de site staan de datasheetwaarden. Bevestigen welke waarden gelden.
+- **SS-serie** toont nu alleen SS305 en SS306. De foto is die van de Braziliaanse site (een kleiner SS-huis); een foto van een SS305/306 is welkom.
+- **SE Mobile** heeft een eigen pagina; de MH-modellen staan niet meer op de SE-pagina.
+- **Foto's van Maxim (30/11)** gekoppeld: SE400E-BH, SE400E-MH, CS-SS305-H114-1R, CS-SS305-H114-2R, CS-SU103-H114-2R en CS-SU103-H114-3R. **SE100E-MH** is als model toegevoegd (artikelnummer SE100 MH-1OS), met de gegevens van oilcleaner.eu (TRIS): er is geen Triple R-datasheet voor dit model. De modelpagina noemt het olievolume (750 l) "datasheet"; graag bevestigen. Nog zonder eigen foto: SE100E-BH, SE200E-BH, SE600E-BH, SE200E-MH, SE200E High Flow, CS-SU102-H114-2R en CS-SS306-H80-2R.
+- **VP20 (vulpomp)** staat onder "Offlinefiltratie met eigen pomp"; foto, artikelnummer en datasheet ontbreken nog.
+- **Industriële oliefiltratie** is samengevoegd met Oplossingen (blok "Oliefiltratie wordt oliebeheer"); de oude URL's verwijzen door naar Oplossingen.
+- **Homepage**: de knop "Oplossingen" bij "1 filterelement tegen 3 soorten vervuiling" gaat nu naar Producten; het label is ongewijzigd. Hernoemen naar "Producten"?
+- **Logo's in de vertrouwensbalk**: 13 logo's van Wikimedia Commons en engelglobal.com, monochroom weergegeven. **Battenfeld** staat nog als tekst: graag een logobestand (SVG) aanleveren. Everllence gebruikt het logo van 2025.
+
+## Foto's van Maxim, tweede reeks (09/12/2026)
+- Gekoppeld: AL200, AL300 en AL400 (vervangen de TRIS-foto's), SE100E-WH (vervangt de 3D-weergave) en SE200E-MH.
+- **AL400**: de bestandsnaam vermeldt artikelnummer TR-121059; de datasheet TR-2019 en TRIS vermelden TR-121051. Welk nummer klopt?
+- **SE200E-MH**: de foto toont de unit met deeltjesteller (MP Filtri ICM 2.0) en een extra spin-on-filter. Is dat de standaarduitvoering of een optie? Nu staat het niet in de specificaties.
+- Nog zonder eigen foto: SE100E-BH, SE200E-BH, SE600E-BH, SE200E Mobile High Flow, CS-SU102-H114-2R, CS-SS306-H80-2R, SS305/SS306 (losse huizen; nu de SS-seriefoto) en VP20 (geen foto).
