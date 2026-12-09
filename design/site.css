@@ -1876,3 +1876,14 @@ h1.h1--long{font-size:clamp(1.875rem,1.2rem + 2.4vw,3.25rem);text-wrap:balance}
 @media (prefers-reduced-motion:reduce){.ask .askrow--auto::after{animation:none;transform:none;opacity:.6}}
 /* contactvak: RRR-logo in plaats van teamfoto */
 .fab__who .fab__logo{width:52px;height:30px;border-radius:0;object-fit:contain;flex:none}
+
+/* Vertrouwensbalk ingetogen: geen kader, kleinere en zachtere logo's, geen scheidingspuntjes */
+.trust{background:none;border:0;border-top:1px solid rgb(255 255 255 / .12);border-radius:0;padding-inline:0}
+.hero--video .trust{padding-block:16px 0}
+.trust p{color:rgb(255 255 255 / .62);font-weight:500;font-size:11px;letter-spacing:.08em}
+.trust .marquee li{padding-inline:clamp(1.25rem,.75rem + 1.5vw,2.25rem)}
+.trust .marquee li::after{display:none}
+.trust .marquee li img{opacity:.55}
+.trust .marquee li:hover img{opacity:.85}
+@media (max-width:767px){.hero--video .trust{border-top:1px solid rgb(255 255 255 / .12);padding:12px 0 0}}
+@media (max-width:767px){.trust .marquee li img{height:18px!important;width:auto}}
